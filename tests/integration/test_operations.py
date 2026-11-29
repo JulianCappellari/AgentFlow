@@ -33,25 +33,33 @@ def test_cpu_lane_progresses_while_model_generates(system, monkeypatch):
     database, engine, client = system
     ai = start(client, publish(client, create(client, "support_ai")), "normal")
     fast = start(client, publish(client, create(client)), "normal")
+    with database.connect() as connection:
+        # Hold the deterministic run back until the model call is in progress.
+        connection.execute("UPDATE runs SET available_at=now()+interval '1 hour' WHERE id=%s", (fast,))
     marks = {}
 
     async def generate(config, value, report):
-        marks["model_started"] = time.monotonic()
-        await asyncio.sleep(2)
-        marks["model_finished"] = time.monotonic()
-        return {"priority": "normal", "summary": "Sintético"}, {"model": config["model"], "duration_ms": 2000}
+        with database.connect(autocommit=True) as connection:
+            connection.execute("UPDATE runs SET available_at=now() WHERE id=%s", (fast,))
+            # The "generation" only ends once the CPU lane has finished the other run. Without concurrent lanes
+            # this would never happen and the wait below would time out.
+            for _ in range(200):
+                status = connection.execute("SELECT status FROM runs WHERE id=%s", (fast,)).fetchone()["status"]
+                if status == "succeeded":
+                    marks["fast_done_during_generation"] = True
+                    break
+                await asyncio.sleep(0.05)
+        return {"priority": "normal", "summary": "Sintético"}, {"model": config["model"], "duration_ms": 1}
 
     monkeypatch.setattr(engine.ollama, "chat", generate)
 
     async def lane(kind):
         with database.connect(autocommit=True) as connection:
-            deadline = time.monotonic() + 12
+            deadline = time.monotonic() + 20
             while time.monotonic() < deadline:
-                statuses = {row["id"]: row["status"] for row in connection.execute(
-                    "SELECT id::text, status FROM runs WHERE id = ANY(%s::uuid[])", ([ai, fast],))}
-                if statuses.get(fast) == "succeeded" and "fast_done" not in marks:
-                    marks["fast_done"] = time.monotonic()
-                if all(value == "succeeded" for value in statuses.values()):
+                statuses = [row["status"] for row in connection.execute(
+                    "SELECT status FROM runs WHERE id = ANY(%s::uuid[])", ([ai, fast],))]
+                if all(value == "succeeded" for value in statuses):
                     return
                 if not await engine.tick(connection, kind):
                     await asyncio.sleep(0.05)
@@ -62,8 +70,8 @@ def test_cpu_lane_progresses_while_model_generates(system, monkeypatch):
     asyncio.run(main())
     assert get_run(client, ai)["status"] == "succeeded"
     assert get_run(client, fast)["status"] == "succeeded"
-    # The deterministic run finished while the model call was still in progress.
-    assert marks["model_started"] < marks["fast_done"] < marks["model_finished"]
+    # The deterministic run started and finished while the model call was still in progress.
+    assert marks.get("fast_done_during_generation") is True
 
 
 def test_retention_purges_old_finished_runs_only(system):
