@@ -1,0 +1,59 @@
+{
+  "date": "20261129-225154",
+  "duration_seconds": 600,
+  "elapsed_with_drain_seconds": 600.2,
+  "load": {
+    "cpu_runs_per_second": 1.0,
+    "ai_run_interval_seconds": 4.0,
+    "active_cap": 16
+  },
+  "settings": {
+    "MODEL_TAG": "qwen3.5:9b",
+    "MAX_CONTEXT": "4096",
+    "MAX_CONCURRENT_LLM": "default",
+    "MAX_CPU_TASKS": "default"
+  },
+  "runs_by_status": {
+    "cpu": {
+      "succeeded": 555
+    },
+    "ai": {
+      "succeeded": 119
+    }
+  },
+  "admission_rejections": {},
+  "errors": [],
+  "run_latency_seconds": {
+    "deterministic": {
+      "n": 555,
+      "median": 0.3,
+      "p95": 1.3,
+      "max": 1.6
+    },
+    "ollama": {
+      "n": 119,
+      "median": 3.2,
+      "p95": 151.4,
+      "max": 177.4
+    }
+  },
+  "throughput_runs_per_minute": 67.4,
+  "api_latency_ms_under_load": {
+    "n": 1790,
+    "median": 21.5,
+    "p95": 26.3,
+    "max": 70.9
+  },
+  "memory_gib": {
+    "host_total": 31.82,
+    "host_used_before": 30.35,
+    "host_used_peak": 30.82,
+    "wsl_vm_peak": 1.93,
+    "ollama_peak": 4.11,
+    "agentflow_containers_peak": 0.21,
+    "target_host_total_below": 28
+  },
+  "vram_mib_peak": 10447,
+  "samples": 97,
+  "cleanup": "temporary workflows and runs deleted"
+}

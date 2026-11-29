@@ -1,0 +1,8 @@
+# Decisions (append-only ADRs)
+
+No decisions recorded yet.
+| ADR-001 | 2026-11-26 | accepted | PostgreSQL is both queue and store for one station | SQLite changes locking and a broker adds operation | Standard Compose, no external service | [ADR](../../docs/adr/001-postgresql-queue.md) | AF-20261126-001 |
+| ADR-002 | 2026-11-26 | accepted | Use a labeled workflow index with branch guides and versions | The original dark rail felt generic to the operator | Light sage navigation and labeled compact layout | [Design](../../docs/DESIGN.md) | AF-20261126-001 |
+| ADR-003 | 2026-11-27 | accepted | Version the support prompt and prioritize abstention when no issue is described | V1 classified a contextual incomplete ticket as normal | New templates use v2 while existing versions remain immutable | [Acceptance](../../docs/ACCEPTANCE.md) | AF-20261126-003 |
+| ADR-004 | 2026-11-29 | accepted | Unknown effects are resolved by an explicit operator reconciliation (delivered resumes the run, not delivered fails it and allows replay with the same idempotency key) | RN-05 requires reconciliation; unknown runs were a dead end | New endpoint and UI card; shared intents across replays must agree | [Session](../sessions/2026-11/AF-20261129-001.md) | AF-20261129-001 |
+| ADR-005 | 2026-11-29 | accepted | One worker process with separate model and CPU lanes plus a per-run lane hint | Spec limits 1 LLM and 3 CPU tasks; a single serial lane blocked deterministic runs, and cross-lane row locks starved the model lane | Deterministic runs proceed during inference; Ollama p95 under load 151 s -> 28.8 s | [Session](../sessions/2026-11/AF-20261129-002.md) | AF-20261129-002 |

@@ -1,0 +1,49 @@
+name: AgentFlow checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:18-alpine
+        env:
+          POSTGRES_USER: agentflow
+          POSTGRES_PASSWORD: ci-fixture-password
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U agentflow -d postgres"
+          --health-interval 3s
+          --health-timeout 3s
+          --health-retries 20
+    env:
+      AGENTFLOW_TEST_DATABASE_URL: postgresql://agentflow:ci-fixture-password@127.0.0.1:5432/postgres
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - run: python -m pip install --require-hashes -r apps/api/requirements.txt
+      - run: python -m pip install pytest==9.0.2 ruff==0.15.4
+      - run: ruff check
+      - run: python -m pytest -q
+      - working-directory: apps/web
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - working-directory: apps/web
+        run: npm run lint && npm run typecheck && npm run build

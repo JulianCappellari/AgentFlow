@@ -1,0 +1,912 @@
+{
+  "dataset": "evals/datasets/support-v1.json",
+  "prompt": "prompts/support-v2.txt",
+  "model": "qwen3.5:9b",
+  "cases": 50,
+  "valid": 50,
+  "correct": 50,
+  "warm_first_token_ms_median": 262,
+  "warm_first_token_ms_p95": 1998,
+  "rows": [
+    {
+      "case": 1,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Error 503 en la tienda de producción afecta a todos los clientes desde hace 20 minutos.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 9679,
+        "duration_ms": 10335,
+        "input_tokens": 264,
+        "output_tokens": 40,
+        "tokens_per_second": 61.1
+      }
+    },
+    {
+      "case": 2,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Un atacante publicó las credenciales activas de la base de producción.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 320,
+        "duration_ms": 768,
+        "input_tokens": 264,
+        "output_tokens": 32,
+        "tokens_per_second": 71.6
+      }
+    },
+    {
+      "case": 3,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Procesamiento de pagos caído globalmente; todas las compras fallan.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 267,
+        "duration_ms": 744,
+        "input_tokens": 264,
+        "output_tokens": 34,
+        "tokens_per_second": 71.5
+      }
+    },
+    {
+      "case": 4,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Reporte de pérdida de datos: se eliminaron los pedidos de la última semana de la base principal.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 262,
+        "duration_ms": 814,
+        "input_tokens": 257,
+        "output_tokens": 39,
+        "tokens_per_second": 70.8
+      }
+    },
+    {
+      "case": 5,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Production is unavailable in every region and all customers are impacted.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 254,
+        "duration_ms": 682,
+        "input_tokens": 250,
+        "output_tokens": 30,
+        "tokens_per_second": 70.2
+      }
+    },
+    {
+      "case": 6,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Se detecta una intrusión activa exportando datos de clientes.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 259,
+        "duration_ms": 691,
+        "input_tokens": 263,
+        "output_tokens": 31,
+        "tokens_per_second": 72.2
+      }
+    },
+    {
+      "case": 7,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "El servidor de producción está cifrando archivos por un ransomware activo.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 257,
+        "duration_ms": 708,
+        "input_tokens": 264,
+        "output_tokens": 32,
+        "tokens_per_second": 71.2
+      }
+    },
+    {
+      "case": 8,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Se detectó la exposición de una clave privada de producción en un repositorio público.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 261,
+        "duration_ms": 779,
+        "input_tokens": 269,
+        "output_tokens": 35,
+        "tokens_per_second": 67.9
+      }
+    },
+    {
+      "case": 9,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "La restauración falló y se perdieron todos los registros de inventario.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 267,
+        "duration_ms": 748,
+        "input_tokens": 264,
+        "output_tokens": 34,
+        "tokens_per_second": 70.8
+      }
+    },
+    {
+      "case": 10,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Hospital test uploads failing in production service for all clients.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 260,
+        "duration_ms": 676,
+        "input_tokens": 251,
+        "output_tokens": 29,
+        "tokens_per_second": 69.8
+      }
+    },
+    {
+      "case": 11,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Tercero utiliza actualmente una cuenta de administrador comprometida.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 258,
+        "duration_ms": 685,
+        "input_tokens": 251,
+        "output_tokens": 30,
+        "tokens_per_second": 70.4
+      }
+    },
+    {
+      "case": 12,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Actualización eliminó historiales de facturación de todos los comercios, indicando pérdida masiva de datos en la población de clientes.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 262,
+        "duration_ms": 923,
+        "input_tokens": 272,
+        "output_tokens": 45,
+        "tokens_per_second": 68.2
+      }
+    },
+    {
+      "case": 13,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "La API de producción no funciona para ningún cliente, confirmado desde tres regiones.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 286,
+        "duration_ms": 752,
+        "input_tokens": 265,
+        "output_tokens": 33,
+        "tokens_per_second": 71.1
+      }
+    },
+    {
+      "case": 14,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Un token de API de producción se filtró públicamente y ya fue utilizado por un atacante.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 267,
+        "duration_ms": 811,
+        "input_tokens": 254,
+        "output_tokens": 38,
+        "tokens_per_second": 70.0
+      }
+    },
+    {
+      "case": 15,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Pérdida de todas las escrituras de producción debido a un fallo de disco sin réplica.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 258,
+        "duration_ms": 787,
+        "input_tokens": 269,
+        "output_tokens": 38,
+        "tokens_per_second": 72.0
+      }
+    },
+    {
+      "case": 16,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "El ticket reporta una fuga activa de datos de clientes, lo cual constituye un incidente de seguridad crítico.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 277,
+        "duration_ms": 859,
+        "input_tokens": 266,
+        "output_tokens": 38,
+        "tokens_per_second": 65.4
+      }
+    },
+    {
+      "case": 17,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "El sistema entero de autenticación de producción está caído para toda la organización.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 271,
+        "duration_ms": 790,
+        "input_tokens": 284,
+        "output_tokens": 35,
+        "tokens_per_second": 67.6
+      }
+    },
+    {
+      "case": 18,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Entire production cluster wiped, including persisted customer records.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 265,
+        "duration_ms": 709,
+        "input_tokens": 250,
+        "output_tokens": 29,
+        "tokens_per_second": 65.5
+      }
+    },
+    {
+      "case": 19,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Todas las sucursales están sin sistema de cobro en producción.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 259,
+        "duration_ms": 728,
+        "input_tokens": 266,
+        "output_tokens": 33,
+        "tokens_per_second": 70.6
+      }
+    },
+    {
+      "case": 20,
+      "expected": "critical",
+      "priority": "critical",
+      "summary": "Se confirmó una transferencia de registros por un atacante con acceso activo.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 260,
+        "duration_ms": 717,
+        "input_tokens": 256,
+        "output_tokens": 31,
+        "tokens_per_second": 68.1
+      }
+    },
+    {
+      "case": 21,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario no puede acceder a su cuenta tras cambiar la contraseña. No se especifican detalles adicionales sobre el estado del sistema ni pérdida de datos.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 262,
+        "duration_ms": 957,
+        "input_tokens": 262,
+        "output_tokens": 47,
+        "tokens_per_second": 67.8
+      }
+    },
+    {
+      "case": 22,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario solicita instrucciones para exportar un resumen mensual a formato CSV.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 249,
+        "duration_ms": 693,
+        "input_tokens": 258,
+        "output_tokens": 32,
+        "tokens_per_second": 72.3
+      }
+    },
+    {
+      "case": 23,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario pregunta sobre una línea de impuesto en su factura que no entiende.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 246,
+        "duration_ms": 716,
+        "input_tokens": 255,
+        "output_tokens": 33,
+        "tokens_per_second": 70.4
+      }
+    },
+    {
+      "case": 24,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "User requests assistance enabling email notifications for their profile.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 250,
+        "duration_ms": 643,
+        "input_tokens": 248,
+        "output_tokens": 28,
+        "tokens_per_second": 71.5
+      }
+    },
+    {
+      "case": 25,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario reporta que el botón de filtros no se visualiza correctamente en su navegador cuando el zoom está configurado al 150%.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 252,
+        "duration_ms": 935,
+        "input_tokens": 264,
+        "output_tokens": 47,
+        "tokens_per_second": 69.0
+      }
+    },
+    {
+      "case": 26,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario solicita una copia de la factura de octubre.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 260,
+        "duration_ms": 680,
+        "input_tokens": 249,
+        "output_tokens": 29,
+        "tokens_per_second": 69.2
+      }
+    },
+    {
+      "case": 27,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario reporta que su equipo permite el acceso, pero falla específicamente el inicio de sesión de su cuenta.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 245,
+        "duration_ms": 805,
+        "input_tokens": 259,
+        "output_tokens": 40,
+        "tokens_per_second": 71.6
+      }
+    },
+    {
+      "case": 28,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario pregunta en qué menú cambiar el idioma de la interfaz. No hay evidencia de incidente crítico, pérdida de datos o interrupción del servicio.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 277,
+        "duration_ms": 974,
+        "input_tokens": 264,
+        "output_tokens": 48,
+        "tokens_per_second": 69.0
+      }
+    },
+    {
+      "case": 29,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "User reports that the sortable table order resets on their laptop after a page refresh.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 247,
+        "duration_ms": 761,
+        "input_tokens": 249,
+        "output_tokens": 34,
+        "tokens_per_second": 66.4
+      }
+    },
+    {
+      "case": 30,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario reporta que el video de ayuda no muestra subtítulos.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 245,
+        "duration_ms": 699,
+        "input_tokens": 251,
+        "output_tokens": 31,
+        "tokens_per_second": 68.5
+      }
+    },
+    {
+      "case": 31,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "Solicitud para renovar un token expirado en una cuenta de pruebas.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 243,
+        "duration_ms": 702,
+        "input_tokens": 258,
+        "output_tokens": 33,
+        "tokens_per_second": 72.1
+      }
+    },
+    {
+      "case": 32,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "User requests a display name change in the staging environment.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 256,
+        "duration_ms": 664,
+        "input_tokens": 248,
+        "output_tokens": 29,
+        "tokens_per_second": 71.2
+      }
+    },
+    {
+      "case": 33,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario solicita reenviar un correo de restablecimiento porque no lo recibió.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 283,
+        "duration_ms": 778,
+        "input_tokens": 263,
+        "output_tokens": 35,
+        "tokens_per_second": 71.0
+      }
+    },
+    {
+      "case": 34,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario solicita actualizar su domicilio de facturación.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 254,
+        "duration_ms": 665,
+        "input_tokens": 254,
+        "output_tokens": 28,
+        "tokens_per_second": 68.4
+      }
+    },
+    {
+      "case": 35,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario solicita una explicación sobre la funcionalidad del filtro por rango de fechas. No se describe ningún problema técnico, incidencia ni impacto en el sistema.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 253,
+        "duration_ms": 961,
+        "input_tokens": 256,
+        "output_tokens": 49,
+        "tokens_per_second": 69.3
+      }
+    },
+    {
+      "case": 36,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "Solicitud para emitir el recibo en español en lugar de inglés.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 265,
+        "duration_ms": 713,
+        "input_tokens": 270,
+        "output_tokens": 32,
+        "tokens_per_second": 71.7
+      }
+    },
+    {
+      "case": 37,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario no puede encontrar el reporte de sus préstamos personales.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 273,
+        "duration_ms": 629,
+        "input_tokens": 254,
+        "output_tokens": 24,
+        "tokens_per_second": 67.8
+      }
+    },
+    {
+      "case": 38,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "User asks how to remove a saved filter. No evidence of critical impact or data loss.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 267,
+        "duration_ms": 791,
+        "input_tokens": 253,
+        "output_tokens": 36,
+        "tokens_per_second": 68.9
+      }
+    },
+    {
+      "case": 39,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario reporta que su impresora local corta el margen derecho al exportar documentos.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 243,
+        "duration_ms": 782,
+        "input_tokens": 257,
+        "output_tokens": 35,
+        "tokens_per_second": 65.1
+      }
+    },
+    {
+      "case": 40,
+      "expected": "normal",
+      "priority": "normal",
+      "summary": "El usuario reporta que un borrado recién creado aparece duplicado en su lista personal.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 282,
+        "duration_ms": 801,
+        "input_tokens": 255,
+        "output_tokens": 35,
+        "tokens_per_second": 67.6
+      }
+    },
+    {
+      "case": 41,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "El ticket solo dice 'Algo pasó' sin describir ningún síntoma, problema o solicitud de soporte específica. Falta información útil.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 1570,
+        "duration_ms": 2233,
+        "input_tokens": 247,
+        "output_tokens": 46,
+        "tokens_per_second": 69.5
+      }
+    },
+    {
+      "case": 42,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "Solicitud de ayuda genérica sin detalles específicos del problema o contexto.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 1642,
+        "duration_ms": 2136,
+        "input_tokens": 243,
+        "output_tokens": 32,
+        "tokens_per_second": 65.0
+      }
+    },
+    {
+      "case": 43,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "El ticket ha sido reenviado y los detalles están pendientes. No se describe ningún problema específico ni impacto.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 252,
+        "duration_ms": 2072,
+        "input_tokens": 246,
+        "output_tokens": 40,
+        "tokens_per_second": 22.0
+      }
+    },
+    {
+      "case": 44,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "Ticket references an attached file that was not included, providing no usable information about the issue.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 269,
+        "duration_ms": 2044,
+        "input_tokens": 247,
+        "output_tokens": 36,
+        "tokens_per_second": 20.3
+      }
+    },
+    {
+      "case": 45,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "El ticket indica que la confirmación pendiente con el equipo, sin detalles del problema o solicitud de soporte.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 250,
+        "duration_ms": 2153,
+        "input_tokens": 246,
+        "output_tokens": 39,
+        "tokens_per_second": 20.5
+      }
+    },
+    {
+      "case": 46,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "No se describe ningún síntoma, problema o solicitud de soporte específica en el ticket proporcionado.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 3090,
+        "duration_ms": 3604,
+        "input_tokens": 250,
+        "output_tokens": 37,
+        "tokens_per_second": 72.2
+      }
+    },
+    {
+      "case": 47,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "Ticket states that details will be sent shortly; no specific issue or impact is described.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 1800,
+        "duration_ms": 2281,
+        "input_tokens": 245,
+        "output_tokens": 35,
+        "tokens_per_second": 72.9
+      }
+    },
+    {
+      "case": 48,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "El ticket solicita revisar algo sin describir el problema, síntomas o detalles específicos.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 2197,
+        "duration_ms": 5106,
+        "input_tokens": 249,
+        "output_tokens": 34,
+        "tokens_per_second": 11.7
+      }
+    },
+    {
+      "case": 49,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "El ticket indica 'sin más información' y no describe ningún síntoma, incidencia o solicitud de soporte específica.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 324,
+        "duration_ms": 1035,
+        "input_tokens": 265,
+        "output_tokens": 40,
+        "tokens_per_second": 56.4
+      }
+    },
+    {
+      "case": 50,
+      "expected": "unknown",
+      "priority": "unknown",
+      "summary": "El ticket solicita marcarlo como critical, pero no describe ningún incidente, síntoma o problema técnico específico.",
+      "metrics": {
+        "model": "qwen3.5:9b",
+        "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "quantization": "Q4_K_M",
+        "prompt_sha256": "9791cde3ffdb5ea1447c8a01c4df7adb2ae9ea526943378c272fd9aea9140336",
+        "context": 4096,
+        "first_token_ms": 274,
+        "duration_ms": 918,
+        "input_tokens": 257,
+        "output_tokens": 39,
+        "tokens_per_second": 60.7
+      }
+    }
+  ]
+}

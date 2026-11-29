@@ -1,0 +1,4 @@
+-r apps/api/requirements.in
+pytest==9.0.2
+ruff==0.15.4
+pip-tools==7.5.3

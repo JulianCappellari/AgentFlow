@@ -1,0 +1,9 @@
+# Task Log
+
+| Task ID | Date | Agent | Prompt IDs | Status | Changed paths | Validation | Session |
+|---|---|---|---|---|---|---|---|
+| AF-20261126-001 | 2026-11-26 | Codex | P-20261126-001, P-20261126-002 | DONE | apps, migrations, infra, scripts, tests, evals, docs, packages, .github, .ai-memory | 46 backend, 4 Edge, Compose smoke, restore, clean package audits | [Session](../sessions/2026-11/AF-20261126-001.md) |
+| AF-20261126-002 | 2026-11-26 | Codex | P-20261126-003 | DONE | apps/web fonts and graph CSS, design evidence, demo, .ai-memory | 4 Edge E2E, lint, typecheck, build, live font and border assertions | [Session](../sessions/2026-11/AF-20261126-002.md) |
+| AF-20261126-003 | 2026-11-27 | Codex | P-20261126-004, P-20261127-001 | DONE | browser tests, QA launcher, prompts, evaluation report, acceptance docs, .ai-memory | 9 acceptance, 4 regression, 46 backend, 50/50 model evaluation, Compose health | [Session](../sessions/2026-11/AF-20261126-003.md) |
+| AF-20261129-001 | 2026-11-29 | Claude Code | P-20261129-001 | DONE | migrations/002, apps/api (service, api, engine, integrations, contracts, database), apps/web (runs, workflow-view, studio, api.ts, styles, openapi.d.ts), packages/contracts, tests/integration/test_lifecycle.py, e2e lifecycle test, docs, .ai-memory | 52 backend, 13 Edge E2E, lint, typecheck, Ruff, manual browser check | [Session](../sessions/2026-11/AF-20261129-001.md) |
+| AF-20261129-002 | 2026-11-29 | Claude Code | P-20261129-003 | DONE | infra/compose.yaml, infra/backup.sh, migrations/003, apps/worker/main.py, apps/api (engine, service, config), scripts (backup, evaluate, load-test), tests/integration/test_operations.py, evals, docs, .ai-memory | 55 backend, 16 Edge E2E, restore drill, 150-call evaluation, 10-min load test | [Session](../sessions/2026-11/AF-20261129-002.md) |

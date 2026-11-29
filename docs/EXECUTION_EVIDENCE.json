@@ -1,0 +1,68 @@
+{
+  "suite_version": "2.3.2",
+  "project_type": "fullstack",
+  "experience_mode": "product",
+  "capabilities": {
+    "has_ui": true,
+    "has_api_or_storage": true,
+    "creative_showcase": false,
+    "uses_gsap_plugins": false,
+    "uses_webgl": false,
+    "has_generated_assets": true,
+    "has_narrative_motion": false,
+    "selects_component_base": true
+  },
+  "skills_read": [
+    {"name": "project-architect", "references": ["workflow-and-gates.md", "routing.md", "security-and-autonomy.md", "fidelity-contract.md", "execution-evidence.md"]},
+    {"name": "product-engineering", "references": ["product-and-mvp.md", "architecture-and-stack.md"]},
+    {"name": "premium-ux-ui", "references": ["design-principles.md", "creative-quality-bar.md", "component-selection.md"]},
+    {"name": "quality-security", "references": ["verification-gates.md", "security-review.md", "visual-acceptance.md", "performance-gates.md"]},
+    {"name": "visual-production", "references": ["asset-pipelines.md", "asset-checklist.md", "availability-and-asset-policy.md"]},
+    {"name": "playwright-best-practices", "references": ["locators.md", "assertions-waiting.md"]},
+    {"name": "vercel-react-best-practices", "references": []},
+    {"name": "emil-design-eng", "references": []},
+    {"name": "frontend-design", "references": []},
+    {"name": "impeccable", "references": ["polish.md", "typeset.md", "hooks.md", "craft-floor.md"]},
+    {"name": "project-memory-bridge", "references": ["schema.md", "operations.md", "security.md"]},
+    {"name": "smart-context-efficiency", "references": []}
+  ],
+  "artifacts": {
+    "product": "docs/PRODUCT.md",
+    "design": "docs/DESIGN.md"
+  },
+  "decisions": {
+    "art_direction": "A light graph-paper workspace, a sage workflow index with branch lines and version references, and one crimson execution action.",
+    "visual_production": "Original product screenshots captured in Edge, composed by render-demo.py and exported locally as a documentation video with FFmpeg."
+  },
+  "visual_review": {
+    "captures": [
+      "docs/visual-review/editor-390.png",
+      "docs/visual-review/editor-768.png",
+      "docs/visual-review/editor-1024.png",
+      "docs/visual-review/editor-1440.png",
+      "docs/visual-review/execution-1280.png"
+    ],
+    "rounds": 4,
+    "blockers_open": 0,
+    "quality_issues_open": ["A fitted large graph requires zoom or the node picker on narrow displays."]
+  },
+  "scope_exclusions": ["Multi-operator accounts, public deployment, arbitrary code, embeddings and agent tools."],
+  "checks": [
+    {"name": "build", "status": "PASS", "evidence": "Compiled the production Next.js image and ran all services through Docker Compose."},
+    {"name": "api-tests", "status": "PASS", "evidence": "46 unit and PostgreSQL integration tests, including authorization and transactional behavior."},
+    {"name": "browser-tests", "status": "PASS", "evidence": "Four regression tests and nine realistic acceptance scenarios in Edge, including real Ollama and a separate unavailable-service run."},
+    {"name": "visual-inspection", "status": "PASS", "evidence": "Final studio screenshots at 390, 768, 1024 and 1440 px and overflow checks down to 320 px. Verified locally loaded IBM Plex Sans, uniform node borders and complete selection outline in Edge."},
+    {"name": "accessibility", "status": "PASS", "evidence": "Axe A/AA subset, keyboard navigation, browser Back, Escape, and focus restoration. Screen reader check was not run."},
+    {"name": "security-review", "status": "PASS", "evidence": "Negative tests for authorization, CSRF, graph validation, approval and effect duplication, plus clean production dependency audits."},
+    {"name": "performance", "status": "PASS", "evidence": "API p95 19.71 ms, warm first-token p95 1,998 ms on the current v2 prompt, final editor LCP 256–488 ms in three local samples. INP and peak RAM were not measured."},
+    {"name": "restore-rehearsal", "status": "PASS", "evidence": "Backup hash and restore verified in two temporary databases, including both final demo workflows and runs."},
+    {"name": "external-http", "status": "NOT_RUN", "evidence": "Receiver double verified. Live destination depends on operator-provided configuration."},
+    {"name": "hosted-ci", "status": "NOT_RUN", "evidence": "The task folder has no Git remote or hosted CI run."}
+  ],
+  "limitations": [
+    "Single local operator and serial worker.",
+    "The receiver and DNS policy were verified with test doubles. No production HTTP receiver was configured.",
+    "INP, screen readers, long-duration load and hosted CI remain unmeasured.",
+    "Ambiguous external effects require manual reconciliation."
+  ]
+}

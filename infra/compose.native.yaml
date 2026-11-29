@@ -1,0 +1,4 @@
+services:
+  db:
+    ports:
+      - "127.0.0.1:${AGENTFLOW_DB_PORT:-5543}:5432"

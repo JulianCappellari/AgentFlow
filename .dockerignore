@@ -1,0 +1,16 @@
+.venv
+.agentflow
+.git
+.ai-memory
+**/node_modules
+**/.next
+**/.next-e2e
+**/.impeccable
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.env
+.env.*
+docs/visual-review
+test-results
+apps/web/test-results

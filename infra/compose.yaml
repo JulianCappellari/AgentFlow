@@ -1,0 +1,102 @@
+name: agentflow
+x-logging: &logging
+  # Bounded container logs: at most 3 files of 10 MB per service.
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+x-backend: &backend
+  build:
+    context: ..
+    dockerfile: infra/api.Dockerfile
+  environment: &backend-env
+    DATABASE_URL: postgresql://agentflow:${POSTGRES_PASSWORD:?Run python scripts/setup.py}@db:5432/agentflow
+    AGENTFLOW_ACCESS_KEY: ${AGENTFLOW_ACCESS_KEY:?Run python scripts/setup.py}
+    PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-http://127.0.0.1:3000}
+    MODEL_TAG: ${MODEL_TAG:-qwen3.5:9b}
+    OLLAMA_BASE_URL: ${OLLAMA_DOCKER_URL:-http://host.docker.internal:11434}
+    MAX_CONTEXT: ${MAX_CONTEXT:-4096}
+    MAX_ACTIVE_RUNS: ${MAX_ACTIVE_RUNS:-20}
+    MAX_STORED_RUNS: ${MAX_STORED_RUNS:-2000}
+    AGENTFLOW_CONNECTORS: ${AGENTFLOW_CONNECTORS:-{}}
+    MAX_CONCURRENT_LLM: ${MAX_CONCURRENT_LLM:-1}
+    MAX_CPU_TASKS: ${MAX_CPU_TASKS:-3}
+    RETENTION_DAYS: ${RETENTION_DAYS:-90}
+  logging: *logging
+  security_opt:
+    - no-new-privileges:true
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: agentflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run python scripts/setup.py}
+      POSTGRES_DB: agentflow
+    volumes:
+      - database:/var/lib/postgresql
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U agentflow -d agentflow"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    logging: *logging
+  backup:
+    image: postgres:18-alpine
+    environment:
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run python scripts/setup.py}
+      BACKUP_INTERVAL_HOURS: ${BACKUP_INTERVAL_HOURS:-24}
+      BACKUP_KEEP_DAYS: ${BACKUP_KEEP_DAYS:-14}
+    entrypoint: [sh, /backup.sh]
+    volumes:
+      - ./backup.sh:/backup.sh:ro
+      - ${BACKUP_DIR:-../.agentflow/backups/daily}:/backups
+    depends_on:
+      db:
+        condition: service_healthy
+    logging: *logging
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+  migrate:
+    <<: *backend
+    command: [python, scripts/migrate.py]
+    depends_on:
+      db:
+        condition: service_healthy
+  api:
+    <<: *backend
+    command: [uvicorn, "agentflow.api:create_app", --factory, --host, 0.0.0.0, --port, "8000", --no-access-log]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 4s
+      timeout: 4s
+      retries: 20
+    restart: unless-stopped
+  worker:
+    <<: *backend
+    command: [python, apps/worker/main.py]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    restart: unless-stopped
+  web:
+    build:
+      context: ..
+      dockerfile: infra/web.Dockerfile
+    environment:
+      NODE_ENV: production
+      NEXT_TELEMETRY_DISABLED: "1"
+    logging: *logging
+    ports:
+      - 127.0.0.1:3000:3000
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  database:
