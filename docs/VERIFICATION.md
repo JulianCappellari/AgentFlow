@@ -15,7 +15,7 @@ Environment tested on 26 November 2026. Windows 11 with Docker Desktop Engine 29
 | Accessibility checks | PASS | Selected axe WCAG A/AA rules, keyboard navigation and browser Back, active workflow indication, Escape and focus return were checked. |
 | Screen reader and physical touchscreen | NOT_RUN | Automated checks used Edge and viewport emulation. |
 | Live third-party HTTP | PASS | 29 November 2026, opt-in suite `apps/web/e2e/external.spec.ts` against httpbin.org with synthetic payloads: delivery with an encrypted Bearer credential, replay reusing the receipt without a second intent, a real HTTP 500 and a real 10 s read timeout both ending in **Por reconciliar**, resolved from the UI as not delivered (replay resent with the same key) and delivered (run completed). The production install still leaves the allowlist empty for the operator to configure. |
-| GitHub-hosted CI | NOT_RUN | Workflow defined locally. The task folder has no Git repository or remote release. |
+| GitHub-hosted CI | PASS | 29 November 2026, first push to JulianCappellari/AgentFlow: Ruff, pytest against PostgreSQL 18, ESLint, TypeScript and the Next.js production build passed on ubuntu-latest ([run](https://github.com/JulianCappellari/AgentFlow/actions/runs/46322664923)). Browser and Ollama suites run locally only. |
 
 ## RF traceability
 

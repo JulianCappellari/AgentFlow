@@ -3,7 +3,7 @@
 - Memory schema: 2.0
 - Updated: 2026-11-29, America/Buenos_Aires
 - Last agent: Claude Code
-- Git: no repository or HEAD at baseline or during this task.
+- Git: main tracks https://github.com/JulianCappellari/AgentFlow.git (initial push 2026-11-29, CI green).
 - Evidence: verified against code, PostgreSQL tests, Compose and an Edge browser.
 
 ## Purpose
