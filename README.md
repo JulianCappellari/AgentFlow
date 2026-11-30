@@ -17,6 +17,8 @@ docker compose --env-file .env -f infra/compose.yaml up -d --build --wait
 
 Open [AgentFlow on this machine](http://127.0.0.1:3000) and use the value of `AGENTFLOW_ACCESS_KEY` in the generated `.env` to sign in. Setup preserves an existing configuration. Keep the key private and backed up separately. It also protects encrypted connector credentials.
 
+If port 3000 is taken, set `AGENTFLOW_WEB_PORT` and `PUBLIC_ORIGIN` (for example `3001` and `http://127.0.0.1:3001`) before `docker compose up`. New to the app? Follow the step-by-step [practice guide in Spanish](docs/GUIA_DE_PRACTICA.md).
+
 To try the app without downloading a model, choose **Soporte sin modelo**, publish the graph and run it with the proposed input. Review the resulting request and open **Resultado** in the execution. For real inference, use **Soporte con IA**. The default is [Qwen3.5 9B](https://ollama.com/library/qwen3.5%3A9b), Apache 2.0. Run `ollama list` first. If the model is absent, run `ollama pull qwen3.5:9b` with adequate disk space, or set `MODEL_TAG` to a local installed model and create a new template.
 
 The standard Compose configuration publishes only the browser port and binds it to loopback. The container connects to Ollama via `host.docker.internal:11434`. If Docker Desktop cannot reach the Windows listener, use the native launcher below. You can also run AgentFlow with the deterministic template while Ollama is stopped.

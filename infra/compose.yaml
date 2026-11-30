@@ -91,7 +91,7 @@ services:
       NEXT_TELEMETRY_DISABLED: "1"
     logging: *logging
     ports:
-      - 127.0.0.1:3000:3000
+      - 127.0.0.1:${AGENTFLOW_WEB_PORT:-3000}:3000
     security_opt:
       - no-new-privileges:true
     depends_on:

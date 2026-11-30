@@ -134,6 +134,8 @@ small { font-size: 0.86em; }
 .palette small { color: var(--muted); margin-top: 2px; }
 .canvas-area { height: clamp(360px, 53vh, 610px); background: var(--canvas); position: relative; isolation: isolate; }
 .canvas-area > div:first-child { width: 100%; height: 100%; }
+/* React Flow's light-dark() colors are compiled to variables that follow the OS theme. The studio is light-only. */
+.canvas-area .react-flow { color-scheme: light; --xy-background-color: transparent; }
 .canvas-nav { display: flex; position: absolute; z-index: 4; bottom: 15px; left: 15px; background: var(--surface); border: 1px solid #dcd5cd; border-radius: 8px; box-shadow: 0 2px 7px #2a21120c; }
 .canvas-nav button { height: 34px; width: 36px; display: grid; place-items: center; padding: 0; border: 0; color: #4e4841; background: transparent; }
 .canvas-nav button + button { border-left: 1px solid var(--line); }
